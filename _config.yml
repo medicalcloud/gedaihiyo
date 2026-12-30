@@ -1,0 +1,21 @@
+title: 外台秘要（王燾）原文
+description: 唐の王燾『外台秘要』（40巻）の原文（校訂・挿入・校異の注つき）。訳はまだない。
+lang: ja
+markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: false
+plugins:
+  - jekyll-relative-links
+  - jekyll-optional-front-matter
+relative_links:
+  enabled: true
+  collections: false
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: default
+exclude:
+  - README.md
+  - LICENSE
